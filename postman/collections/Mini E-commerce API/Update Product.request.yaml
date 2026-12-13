@@ -1,0 +1,13 @@
+$kind: http-request
+name: Update Product
+url: '{{base_url}}/api/v1/products/{{product_id}}'
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "stock": 10
+    }
+order: 4000
